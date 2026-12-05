@@ -14,6 +14,10 @@ const Footer = () => {
             fiftytwoormore@lindaninc.com
           </a>
           {" · "}
+          <Link to="/about" className="hover:text-foreground transition-colors">
+            About us
+          </Link>
+          {" · "}
           <Link to="/privacy" className="hover:text-foreground transition-colors">
             Privacy Policy
           </Link>

@@ -6,3 +6,6 @@
 - Owner-supplied facts (founder identity, usage counts) live in `src/lib/siteFacts.ts`; sections depending on them render nothing while the values are empty, so invented proof never ships.
 - Product images are WebP width variants in `src/assets` used with `srcSet`/`sizes` and explicit dimensions; only the hero image loads eagerly.
 - Each page sets its own title and canonical via `usePageMeta`; add new public pages to `public/sitemap.xml` and `public/llms.txt`.
+- `index.html` keeps a plain-HTML intro (`#static-intro`: h1, definition, internal links) inside `#root` for crawlers that run no scripts; keep its headline and facts in step with the hero, and it removes itself on non-home paths.
+- `src/lib/siteFacts.ts` must stay import-free: `vite.config.ts` reads `company` from it for the Organization JSON-LD (`sameAs` comes from `company.profiles`).
+- Sitemap `lastmod` is the date a page's content last changed, never the build date.

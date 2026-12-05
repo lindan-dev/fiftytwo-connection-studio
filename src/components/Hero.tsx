@@ -20,7 +20,7 @@ const Hero = () => {
               The 52-week intimacy streak for couples.
             </h1>
             <p className="text-xl lg:text-2xl text-muted-foreground mb-3">
-              The app for couples who want to make time for each other — and laugh about it too.
+              fiftytwoormore is the app for couples who want to make time for each other — and laugh about it too.
             </p>
             <p className="text-xl lg:text-2xl font-medium mb-8">
               Log once a week. No details. Just awareness.

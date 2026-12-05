@@ -1,3 +1,5 @@
+// Facts only the owner can supply. Keep this file free of imports -
+// vite.config.ts loads it at build time.
 // Facts only the owner can supply. Sections that depend on them stay hidden
 // until the values are filled in, so nothing invented ever reaches the page.
 export const founder = {
@@ -11,3 +13,13 @@ export const founder = {
 
 // Real number of couples using the app; null hides the counter.
 export const couplesCount: number | null = null;
+
+export const company = {
+  legalName: "Lindan AB",
+  email: "fiftytwoormore@lindaninc.com",
+  basedIn: "Gothenburg, Sweden", // the About page leaves it out while empty
+  since: "2025", // the About page leaves it out while empty
+  // Public company profiles (X, Instagram, LinkedIn...). Listed as "sameAs"
+  // in the organization's structured data when filled in.
+  profiles: ["https://www.instagram.com/fiftytwoormore/"] as string[],
+};

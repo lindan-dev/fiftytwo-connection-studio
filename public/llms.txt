@@ -9,5 +9,6 @@
 ## Pages
 
 - [Home](https://fiftytwoormore.com/): what the app is, how it works, cost, and frequently asked questions
+- [About](https://fiftytwoormore.com/about): who builds fiftytwoormore, why, and how to contact them
 - [Privacy Policy](https://fiftytwoormore.com/privacy): what is collected, who can see it, and how to delete it
 - [App Store listing](https://apps.apple.com/app/apple-store/id6786413171)

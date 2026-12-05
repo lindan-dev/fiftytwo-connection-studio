@@ -3,6 +3,7 @@ import react from "@vitejs/plugin-react-swc";
 import path from "path";
 import { componentTagger } from "lovable-tagger";
 import { faqs } from "./src/lib/faqs";
+import { company } from "./src/lib/siteFacts";
 
 const SITE_URL = "https://fiftytwoormore.com";
 const APP_STORE_URL = "https://apps.apple.com/app/apple-store/id6786413171";
@@ -17,10 +18,11 @@ function structuredData(): Plugin {
       "@context": "https://schema.org",
       "@type": "Organization",
       name: "fiftytwoormore",
-      legalName: "Lindan AB",
+      legalName: company.legalName,
       url: `${SITE_URL}/`,
       logo: `${SITE_URL}/android-chrome-512x512.png`,
-      email: "fiftytwoormore@lindaninc.com",
+      email: company.email,
+      ...(company.profiles.length ? { sameAs: company.profiles } : {}),
     },
     {
       "@context": "https://schema.org",
