@@ -1,5 +1,6 @@
 import { Heart } from "lucide-react";
-import progressCard from "@/assets/progress-card.png";
+import progressCard669 from "@/assets/progress-card-669.webp";
+import progressCard1338 from "@/assets/progress-card-1338.webp";
 import {
   Dialog,
   DialogContent,
@@ -24,7 +25,13 @@ const About = () => {
         {/* 2. Progress card */}
         <div className="mt-6 lg:mt-12 mb-6 lg:mb-12 xl:mb-16 flex justify-center px-0 lg:px-4">
           <img
-            src={progressCard}
+            src={progressCard1338}
+            srcSet={`${progressCard669} 669w, ${progressCard1338} 1338w`}
+            sizes="(min-width: 832px) 768px, 100vw"
+            width={1338}
+            height={254}
+            loading="lazy"
+            decoding="async"
             alt="Progress tracking showing 41/52 this year"
             className="w-full max-w-3xl rounded-xl lg:rounded-2xl shadow-card"
           />

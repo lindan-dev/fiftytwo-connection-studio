@@ -1,0 +1,13 @@
+# fiftytwoormore
+
+> The 52-week intimacy streak app for couples. Once a week, each partner answers one question: did something intimate happen? Yes or no. No details, no advice, no judgment. Only the two partners can see their data.
+
+- Built for existing couples. Not for dating, not therapy.
+- Free during beta. No credit card.
+- Available for iPhone on the App Store.
+
+## Pages
+
+- [Home](https://fiftytwoormore.com/): what the app is, how it works, cost, and frequently asked questions
+- [Privacy Policy](https://fiftytwoormore.com/privacy): what is collected, who can see it, and how to delete it
+- [App Store listing](https://apps.apple.com/app/apple-store/id6786413171)

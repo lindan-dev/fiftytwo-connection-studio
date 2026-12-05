@@ -19,6 +19,7 @@ const GetStarted = () => {
           <li>Private by default</li>
           <li>No explicit details</li>
           <li>No advice, no judgment</li>
+          <li>Not for dating. Not therapy. Just the two of you, once a week.</li>
         </ul>
       </div>
     </section>

@@ -36,6 +36,13 @@ const WhyTrack = () => {
 
           <p>We apply this logic to almost everything. Except intimacy.</p>
 
+          <p>
+            You both noticed the weeks slipping. One of you wanted to be close, the other was tired, and nobody wanted
+            to be the one to bring it up.
+          </p>
+
+          <p>Neither of you has to bring it up — the app asks. You just answer.</p>
+
           <p className="text-foreground font-medium">And that's the gap Fiftytwoormore exists to explore.</p>
 
           <p>Helping us switch from autopilot to intention. Once a week. Low bar. High awareness.</p>

@@ -18,7 +18,7 @@ const HowItWorks = () => {
   ];
 
   return (
-    <section className="py-16 px-6">
+    <section id="how-it-works" className="py-16 px-6 scroll-mt-24">
       <div className="container max-w-4xl mx-auto">
         <h2 className="text-3xl lg:text-4xl font-bold text-center mb-12">
           How it works

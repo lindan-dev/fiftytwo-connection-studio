@@ -11,9 +11,18 @@ import GetStarted from "@/components/GetStarted";
 import FAQ from "@/components/FAQ";
 import FinalCTA from "@/components/FinalCTA";
 import Footer from "@/components/Footer";
+import Header from "@/components/Header";
+import Cost from "@/components/Cost";
+import Founder from "@/components/Founder";
+import CouplesCount from "@/components/CouplesCount";
+import { usePageMeta } from "@/hooks/use-page-meta";
 
 const Index = () => {
+  usePageMeta("fiftytwoormore - the 52-week intimacy streak app for couples", "/");
+
   return (
+    <>
+    <Header />
     <main className="min-h-screen">
       <Hero />
       <About />
@@ -23,12 +32,16 @@ const Index = () => {
       <Features />
       <TherapyCallout />
       <CalendarPreview />
+      <Founder />
+      <CouplesCount />
       <Testimonials />
       <GetStarted />
+      <Cost />
       <FAQ />
       <FinalCTA />
       <Footer />
     </main>
+    </>
   );
 };
 
