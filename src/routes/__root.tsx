@@ -19,7 +19,6 @@ import appCss from "../styles.css?url";
 
 const DESCRIPTION =
   "fiftytwoormore is the app that helps couples keep their connection alive, one week at a time. Log once a week, yes or no. No details. Just awareness.";
-const OG_IMAGE = "https://fiftytwoormore.com/og-image.png";
 
 // ported from main.tsx — HeyCatch needs the browser, so it loads after the
 // page is interactive and starts exactly once per page load.
@@ -51,12 +50,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { property: "og:type", content: "website" },
       { property: "og:title", content: HOME_TITLE },
       { property: "og:description", content: DESCRIPTION },
-      { property: "og:image", content: OG_IMAGE },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:site", content: "@fiftytwoormore" },
       { name: "twitter:title", content: HOME_TITLE },
       { name: "twitter:description", content: DESCRIPTION },
-      { name: "twitter:image", content: OG_IMAGE },
     ],
     links: [
       { rel: "stylesheet", href: appCss },
@@ -70,7 +67,6 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { rel: "icon", type: "image/png", sizes: "32x32", href: "/favicon-32x32.png" },
       { rel: "icon", type: "image/png", sizes: "16x16", href: "/favicon-16x16.png" },
       { rel: "apple-touch-icon", sizes: "180x180", href: "/apple-touch-icon.png" },
-      { rel: "manifest", href: "/site.webmanifest" },
     ],
     scripts: structuredDataScripts,
   }),
