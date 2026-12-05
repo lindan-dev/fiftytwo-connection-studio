@@ -1,9 +1,9 @@
 import { founder } from "@/lib/siteFacts";
 
-// "Why I built this" block. Renders nothing until the founder's real name and
+// "Why we built this" block. Renders nothing until the founders' real names and
 // story are filled in (src/lib/siteFacts.ts).
 const Founder = () => {
-  if (!founder.firstName || !founder.story) return null;
+  if (!founder.names || !founder.story) return null;
 
   return (
     <section id="founder" className="py-16 px-6">
@@ -12,7 +12,7 @@ const Founder = () => {
           {founder.photoUrl && (
             <img
               src={founder.photoUrl}
-              alt={`${founder.firstName}, founder of fiftytwoormore`}
+              alt={`${founder.names}, who built fiftytwoormore`}
               width={96}
               height={96}
               loading="lazy"
@@ -20,10 +20,10 @@ const Founder = () => {
             />
           )}
           <div className="text-center sm:text-left">
-            <h2 className="text-2xl lg:text-3xl font-bold mb-3">Why I built this</h2>
+            <h2 className="text-2xl lg:text-3xl font-bold mb-3">Why we built this</h2>
             <p className="text-muted-foreground leading-relaxed whitespace-pre-line">{founder.story}</p>
             <p className="mt-4 font-medium">
-              — {founder.firstName}
+              — {founder.names}
               {founder.profileUrl && (
                 <>
                   {" · "}
