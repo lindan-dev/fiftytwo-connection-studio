@@ -1,5 +1,4 @@
-// Facts only the owner can supply. Keep this file free of imports -
-// vite.config.ts loads it at build time.
+// Facts only the owner can supply. Keep this file free of imports.
 // Facts only the owner can supply. Sections that depend on them stay hidden
 // until the values are filled in, so nothing invented ever reaches the page.
 export const founder = {

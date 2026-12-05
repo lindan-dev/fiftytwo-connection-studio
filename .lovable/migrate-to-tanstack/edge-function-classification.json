@@ -1,0 +1,7 @@
+{"functions": [
+  {"name": "check-beta-status", "classification": "unknown", "signal": "no call sites in src/; requires a service-role bearer token, so its caller is another backend (the main app, per project notes)", "outcome": "left"},
+  {"name": "cleanup-expired-signups", "classification": "unknown", "signal": "no call sites in src/; service-role bearer token; batch cleanup that looks scheduled, schedule not recorded in the repo", "outcome": "left"},
+  {"name": "get-beta-signups-count", "classification": "unknown", "signal": "no call sites in src/; service-role bearer token", "outcome": "left"},
+  {"name": "notify-beta-signup", "classification": "unknown", "signal": "no call sites in src/; service-role bearer token", "outcome": "left"},
+  {"name": "send-user-reminders", "classification": "unknown", "signal": "no call sites in src/; service-role bearer token; batch reminder emails that look scheduled, schedule not recorded in the repo", "outcome": "left"}
+]}

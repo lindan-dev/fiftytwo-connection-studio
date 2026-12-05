@@ -1,11 +1,8 @@
 import { Heart } from "lucide-react";
-import { Link } from "react-router-dom";
-import { usePageMeta } from "@/hooks/use-page-meta";
+import { Link } from "@/lib/router-compat";
 import { founder, company } from "@/lib/siteFacts";
 
 export default function About() {
-  usePageMeta("About - fiftytwoormore", "/about");
-
   return (
     <div className="min-h-screen bg-background">
       <header className="py-6 px-6 border-b">

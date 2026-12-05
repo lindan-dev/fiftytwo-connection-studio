@@ -1,7 +1,7 @@
 // Single source for the FAQ: the on-page FAQ section and the FAQPage
-// structured data injected into index.html (see vite.config.ts) both read
+// structured data in the page head (see src/lib/structuredData.ts) both read
 // this list, so the two can never drift apart. Keep this file free of
-// imports - vite.config.ts loads it at build time.
+// imports.
 export interface FaqItem {
   question: string;
   answer: string;

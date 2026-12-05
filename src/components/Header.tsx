@@ -1,5 +1,5 @@
 import { Heart } from "lucide-react";
-import { Link } from "react-router-dom";
+import { Link } from "@/lib/router-compat";
 import { Button } from "@/components/ui/button";
 import { getAppUrlWithCt } from "@/lib/appLinks";
 
@@ -7,7 +7,7 @@ const linkClass = "text-muted-foreground hover:text-foreground transition-colors
 
 const Header = () => {
   return (
-    <header className="sticky top-0 z-40 border-b bg-background/90 backdrop-blur">
+    <header className="sticky top-0 z-40 border-b bg-background/90 backdrop-blur-sm">
       <div className="container max-w-6xl mx-auto px-6 py-3 flex flex-wrap items-center justify-between gap-x-6 gap-y-2">
         <Link to="/" className="inline-flex items-center gap-2 font-semibold">
           <Heart className="w-5 h-5 text-primary fill-primary" />

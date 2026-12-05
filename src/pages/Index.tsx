@@ -15,11 +15,8 @@ import Header from "@/components/Header";
 import Cost from "@/components/Cost";
 import Founder from "@/components/Founder";
 import CouplesCount from "@/components/CouplesCount";
-import { usePageMeta } from "@/hooks/use-page-meta";
 
 const Index = () => {
-  usePageMeta("fiftytwoormore - the 52-week intimacy streak app for couples", "/");
-
   return (
     <>
     <Header />

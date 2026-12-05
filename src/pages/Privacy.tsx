@@ -1,14 +1,11 @@
 import { Heart } from "lucide-react";
-import { Link } from "react-router-dom";
-import { usePageMeta } from "@/hooks/use-page-meta";
+import { Link } from "@/lib/router-compat";
 
 // NOTE: this content is a starting-point draft, not legal advice. It
 // should be reviewed by someone with legal competence before relying on
 // it for a public App Store submission - especially given the app
 // collects a sensitive data category and has EU/GDPR-covered users.
 export default function Privacy() {
-  usePageMeta("Privacy Policy - fiftytwoormore", "/privacy");
-
   return (
     <div className="min-h-screen bg-[hsl(var(--beige))]">
       <header className="py-6 px-6 border-b border-[hsl(var(--warm-text))]/10">
