@@ -28,6 +28,7 @@ export type Database = {
           second_reminder_sent: boolean | null
           third_reminder_sent: boolean | null
         }
+        ComputedFields: never
         Insert: {
           app_signup_completed?: boolean | null
           app_signup_completed_at?: string | null
