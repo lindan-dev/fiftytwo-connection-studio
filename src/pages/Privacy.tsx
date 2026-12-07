@@ -27,7 +27,7 @@ export default function Privacy() {
               Privacy Policy
             </h1>
             <p className="text-sm text-[hsl(var(--warm-text-light))]">
-              Last updated: October 2026
+              Last updated: 2026-12-07
             </p>
           </div>
 
@@ -59,6 +59,15 @@ export default function Privacy() {
                 <strong>Crash reports:</strong> if the app crashes or runs into an unexpected error, a technical report is sent to our error-reporting provider (see "Data storage" below). It contains the error message and technical details such as device model, operating system version and app version
               </li>
             </ul>
+          </section>
+
+          <section className="space-y-4">
+            <h2 className="text-xl font-medium text-[hsl(var(--warm-text))]">
+              Planned moments
+            </h2>
+            <p className="text-[hsl(var(--warm-text))]">
+              If you plan a moment with your partner, we store the day you planned, which of you planned it, and whether your partner confirmed it. Planned moments contain no text, notes or location. Your partner can see your plan and confirm it. A planned moment is removed when you remove it, when you log that day, or when either of you disconnects or deletes the account, in which case it is deleted for both of you. If you have notifications turned on, we may send a short, neutral notification when your partner plans a moment or confirms yours.
+            </p>
           </section>
 
           <section className="space-y-4">
