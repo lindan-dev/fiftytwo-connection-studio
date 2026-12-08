@@ -24,7 +24,7 @@ export default function Privacy() {
         <div className="container max-w-3xl mx-auto space-y-10">
           <div className="space-y-2">
             <h1 className="text-3xl font-medium text-[hsl(var(--warm-text))]">Privacy Policy</h1>
-            <p className="text-sm text-[hsl(var(--warm-text-light))]">Last updated: 2026-12-07</p>
+            <p className="text-sm text-[hsl(var(--warm-text-light))]">Last updated: 2026-12-08</p>
           </div>
 
           <section className="space-y-4">
@@ -63,14 +63,13 @@ export default function Privacy() {
           <section className="space-y-4">
             <h2 className="text-xl font-medium text-[hsl(var(--warm-text))]">Planned moments</h2>
             <p className="text-[hsl(var(--warm-text))]">
-              If you plan a moment with your partner, we store the day you planned, which of you planned it, and whether
-              your partner confirmed it. We store the day, who planned it, whether your partner has confirmed, and an
-              optional short note (up to 140 characters) that you may add when you plan. Only you and your partner can
-              see it. We never store notes or locations for planned moments other than that note. Your partner can see
-              your plan and confirm it. A planned moment is removed when you remove it, when you log that day, or when
-              either of you disconnects or deletes the account, in which case it is deleted for both of you. If you have
-              notifications turned on, we may send a short, neutral notification when your partner plans a moment or
-              confirms yours.
+              If you plan a moment with your partner, we store the day you planned, which of you planned it, whether
+              your partner confirmed it, and an optional short note (up to 140 characters) that you can add when you
+              plan. Planned moments contain no location. Only you and your partner can see a plan and its note, and
+              your partner can confirm the plan. A planned moment, including its note, is removed when you remove it,
+              when you log that day, or when either of you disconnects or deletes the account, in which case it is
+              deleted for both of you. If you have notifications turned on, we may send a short, neutral notification
+              when your partner plans a moment or confirms yours. The notification never contains the note.
             </p>
           </section>
 
