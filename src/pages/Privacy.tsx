@@ -23,115 +23,106 @@ export default function Privacy() {
       <main className="py-12 px-6">
         <div className="container max-w-3xl mx-auto space-y-10">
           <div className="space-y-2">
-            <h1 className="text-3xl font-medium text-[hsl(var(--warm-text))]">
-              Privacy Policy
-            </h1>
-            <p className="text-sm text-[hsl(var(--warm-text-light))]">
-              Last updated: 2026-12-07
-            </p>
+            <h1 className="text-3xl font-medium text-[hsl(var(--warm-text))]">Privacy Policy</h1>
+            <p className="text-sm text-[hsl(var(--warm-text-light))]">Last updated: 2026-12-07</p>
           </div>
 
           <section className="space-y-4">
             <p className="text-[hsl(var(--warm-text))]">
-              fiftytwoormore ("we", "us") is operated by Lindan AB. This policy explains what
-              information we collect and how we use it.
+              fiftytwoormore ("we", "us") is operated by Lindan AB. This policy explains what information we collect and
+              how we use it.
             </p>
           </section>
 
           <section className="space-y-4">
-            <h2 className="text-xl font-medium text-[hsl(var(--warm-text))]">
-              What we collect
-            </h2>
+            <h2 className="text-xl font-medium text-[hsl(var(--warm-text))]">What we collect</h2>
             <ul className="list-disc list-inside space-y-2 text-[hsl(var(--warm-text))]">
               <li>
                 <strong>Account information:</strong> name and email address, provided when you sign up
               </li>
               <li>
-                <strong>Activity data:</strong> dates, optional notes, optional location, and optional emoji tags you choose to log
+                <strong>Activity data:</strong> dates, optional notes, optional location, and optional emoji tags you
+                choose to log
               </li>
               <li>
-                <strong>Partner connection:</strong> your invite code and the fact that you're connected to another user's account, if applicable
+                <strong>Partner connection:</strong> your invite code and the fact that you're connected to another
+                user's account, if applicable
               </li>
               <li>
-                <strong>Push notification token:</strong> a device identifier used to deliver notifications, if you enable them
+                <strong>Push notification token:</strong> a device identifier used to deliver notifications, if you
+                enable them
               </li>
               <li>
-                <strong>Crash reports:</strong> if the app crashes or runs into an unexpected error, a technical report is sent to our error-reporting provider (see "Data storage" below). It contains the error message and technical details such as device model, operating system version and app version
+                <strong>Crash reports:</strong> if the app crashes or runs into an unexpected error, a technical report
+                is sent to our error-reporting provider (see "Data storage" below). It contains the error message and
+                technical details such as device model, operating system version and app version
               </li>
             </ul>
           </section>
 
           <section className="space-y-4">
-            <h2 className="text-xl font-medium text-[hsl(var(--warm-text))]">
-              Planned moments
-            </h2>
+            <h2 className="text-xl font-medium text-[hsl(var(--warm-text))]">Planned moments</h2>
             <p className="text-[hsl(var(--warm-text))]">
-              If you plan a moment with your partner, we store the day you planned, which of you planned it, and whether your partner confirmed it. Planned moments contain no text, notes or location. Your partner can see your plan and confirm it. A planned moment is removed when you remove it, when you log that day, or when either of you disconnects or deletes the account, in which case it is deleted for both of you. If you have notifications turned on, we may send a short, neutral notification when your partner plans a moment or confirms yours.
+              If you plan a moment with your partner, we store the day you planned, which of you planned it, and whether
+              your partner confirmed it. We store the day, who planned it, whether your partner has confirmed, and an
+              optional short note (up to 140 characters) that you may add when you plan. Only you and your partner can
+              see it. We never store notes or locations for planned moments other than that note. Your partner can see
+              your plan and confirm it. A planned moment is removed when you remove it, when you log that day, or when
+              either of you disconnects or deletes the account, in which case it is deleted for both of you. If you have
+              notifications turned on, we may send a short, neutral notification when your partner plans a moment or
+              confirms yours.
             </p>
           </section>
 
           <section className="space-y-4">
-            <h2 className="text-xl font-medium text-[hsl(var(--warm-text))]">
-              How we use it
-            </h2>
+            <h2 className="text-xl font-medium text-[hsl(var(--warm-text))]">How we use it</h2>
             <p className="text-[hsl(var(--warm-text))]">
-              We use this information solely to provide the app's core functionality: your
-              account, your shared data with your connected partner, and basic product analytics
-              to understand how the app is used (e.g. which features are used, not the content of
-              what you log).
+              We use this information solely to provide the app's core functionality: your account, your shared data
+              with your connected partner, and basic product analytics to understand how the app is used (e.g. which
+              features are used, not the content of what you log).
             </p>
           </section>
 
           <section className="space-y-4">
-            <h2 className="text-xl font-medium text-[hsl(var(--warm-text))]">
-              Who can see your data
-            </h2>
+            <h2 className="text-xl font-medium text-[hsl(var(--warm-text))]">Who can see your data</h2>
             <p className="text-[hsl(var(--warm-text))]">
-              Only you and the partner you've connected with can see your logged activities. We do
-              not sell your data, and we do not share it with third parties for advertising
-              purposes.
+              Only you and the partner you've connected with can see your logged activities. We do not sell your data,
+              and we do not share it with third parties for advertising purposes.
             </p>
           </section>
 
           <section className="space-y-4">
-            <h2 className="text-xl font-medium text-[hsl(var(--warm-text))]">
-              Data storage
-            </h2>
+            <h2 className="text-xl font-medium text-[hsl(var(--warm-text))]">Data storage</h2>
             <p className="text-[hsl(var(--warm-text))]">
-              Your data is stored with Supabase, our backend infrastructure provider, using
-              industry-standard security practices including row-level access controls.
+              Your data is stored with Supabase, our backend infrastructure provider, using industry-standard security
+              practices including row-level access controls.
             </p>
             <p className="text-[hsl(var(--warm-text))]">
-              Crash reports are handled by Sentry (sentry.io), hosted in the EU. We do not attach your
-              account, name, email, notes or location to these reports, and we use them only to find
-              and fix bugs.
+              Crash reports are handled by Sentry (sentry.io), hosted in the EU. We do not attach your account, name,
+              email, notes or location to these reports, and we use them only to find and fix bugs.
             </p>
           </section>
 
           <section className="space-y-4">
-            <h2 className="text-xl font-medium text-[hsl(var(--warm-text))]">
-              Your rights
-            </h2>
+            <h2 className="text-xl font-medium text-[hsl(var(--warm-text))]">Your rights</h2>
             <p className="text-[hsl(var(--warm-text))]">
-              You can request deletion of your account and all associated data at any time from
-              within the app (Profile → Forget Me), or by contacting us at{" "}
+              You can request deletion of your account and all associated data at any time from within the app (Profile
+              → Forget Me), or by contacting us at{" "}
               <a href="mailto:fiftytwoormore@lindaninc.com" className="text-primary hover:underline">
                 fiftytwoormore@lindaninc.com
               </a>
-              . If you are located in the EU/EEA, you have additional rights under GDPR, including
-              the right to access, correct, or export your data.
+              . If you are located in the EU/EEA, you have additional rights under GDPR, including the right to access,
+              correct, or export your data.
             </p>
             <p className="text-[hsl(var(--warm-text))] mt-3">
-              Your activity history belongs to you and your partner together. If either of you
-              deletes their account or disconnects from the other, the shared history is deleted
-              for both of you, so it never remains with only one of you.
+              Your activity history belongs to you and your partner together. If either of you deletes their account or
+              disconnects from the other, the shared history is deleted for both of you, so it never remains with only
+              one of you.
             </p>
           </section>
 
           <section className="space-y-4">
-            <h2 className="text-xl font-medium text-[hsl(var(--warm-text))]">
-              Contact
-            </h2>
+            <h2 className="text-xl font-medium text-[hsl(var(--warm-text))]">Contact</h2>
             <p className="text-[hsl(var(--warm-text))]">
               <a href="mailto:fiftytwoormore@lindaninc.com" className="text-primary hover:underline">
                 fiftytwoormore@lindaninc.com
@@ -143,5 +134,3 @@ export default function Privacy() {
     </div>
   );
 }
-
-
